@@ -74,13 +74,6 @@ all three airfoils at a Reynolds number of 3 million. That figure comes from
 a flat plate friction formula, not the panel method. It assumes turbulent
 flow over the whole surface, so it will read higher than wind tunnel data.
 
-## What I learned
-
-[FILL IN: two or three sentences in your own words, once you have worked
-through the code. For example: why the Kutta condition is needed, why the
-panel method gives more lift than thin airfoil theory, or why an inviscid
-method cannot predict drag.]
-
 ## Next steps
 
 - Compare against published wind tunnel data for these airfoils
